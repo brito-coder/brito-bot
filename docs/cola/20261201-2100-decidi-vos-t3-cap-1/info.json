@@ -1,0 +1,25 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-02T00:00:00.000Z",
+  "cuando_mendoza": "2026-12-01 21:00",
+  "caption": "Te escribe una clienta a las 23:52 en plena cena familiar: ¿le contestás o lo dejás para mañana? 🌙\nDECIDÍ VOS · TEMPORADA 3 · CAPÍTULO 1\n\nEs Marta, la de todos los sábados: quiere lugar mañana a las 8 para el cumpleaños de su hija. En tu mesa está tu cuñado, el del local de enfrente, comiendo con el celular en el bolsillo. No lo tocó. Y a las 23:53 Marta ya había reservado enfrente.\n\n🅰️ Le contestás ya, desde la mesa… pero tu hija no te habla en toda la cena\n🅱️ Mañana a primera hora… capaz que Marta te espera, o capaz que no\n\n¿A o B? Te leo abajo. Lo más votado pasa en el capítulo 2.\nY si no querés elegir nunca más entre tu familia y tus clientes, comentá DEMO y te muestro cómo quedaría tu WhatsApp.\nHistoria ficticia.\n\n#mendoza #emprendedoresargentinos #whatsappbusiness #comerciolocal #historiasinteractivas",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "DECIDÍ VOS T3 cap 1",
+  "frases": [
+    "¡Voto contado! 🗳️ Lo más votado pasa en el capítulo 2.",
+    "Anotado 👀 ¿Familia o Marta? En el capítulo 2 se sabe.",
+    "¡Ese voto suma! 🔥 Activá las notificaciones para el capítulo 2.",
+    "Elegiste 😏 Veremos si la mayoría piensa igual…",
+    "¡Gracias por votar! El capítulo 2 arranca con lo que eligió la mayoría 🔔"
+  ],
+  "votacion": [
+    "A",
+    "B"
+  ],
+  "palabra": "DEMO",
+  "anterior": null
+}
