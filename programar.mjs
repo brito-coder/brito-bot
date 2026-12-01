@@ -6,6 +6,7 @@
 //     --bot "DECIDÍ VOS cap 2"     -> cuando salga, el bot responde sus comentarios
 //     --frases-archivo f.txt       -> frases para esas respuestas (una por línea)
 //     --votacion                   -> cuenta los votos A/B de ese reel
+//     --portada tapa.jpg           -> portada propia del reel (cover_url)
 //     --palabra DEMO               -> palabra clave: quien la comente recibe «te escribo por privado» y a Lautaro le llega el aviso
 //     --anterior "DECIDÍ VOS cap 1" -> al capítulo anterior le cambia las respuestas a "ya salió el siguiente"
 //     --sin-facebook               -> no lo sube también a la página de Facebook
@@ -100,6 +101,11 @@ const archivos = fuentes.map((f, i) => {
   return nombre;
 });
 
+// Portada propia del reel (JPG o PNG): se publica como tapa con cover_url
+let portada = null;
+if (tipo === 'reel' && arg('--portada')) { const f = arg('--portada'); portada = 'portada.jpg'; const destino = path.join(dir, portada);
+  if (path.extname(f).toLowerCase() === '.png') execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '92', f, '--out', destino], { stdio: 'ignore' }); else fs.copyFileSync(f, destino); }
+
 const info = {
   tipo,
   cuando: fecha.toISOString(),
@@ -114,6 +120,7 @@ const info = {
     : null,
   votacion: flag('--votacion') ? ['A', 'B'] : null,
   palabra: arg('--palabra') || null,
+  portada,
   anterior: arg('--anterior') || null,
 };
 fs.writeFileSync(path.join(dir, 'info.json'), JSON.stringify(info, null, 2) + '\n');
