@@ -47,7 +47,7 @@ for (const d of fs.readdirSync(COLA).sort()) {
 
     info.publicado = { media_id: r.mediaId, permalink: r.permalink, fecha: new Date().toISOString() };
     delete info.error;
-    if (info.bot) agregarAlBot({ nombre: info.bot, permalink: r.permalink, mediaId: r.mediaId, frases: info.frases, votacion: info.votacion });
+    if (info.bot) agregarAlBot({ nombre: info.bot, permalink: r.permalink, mediaId: r.mediaId, frases: info.frases, votacion: info.votacion, palabra: info.palabra });
     if (info.anterior) avisarAnterior(info.anterior);
 
     // También en la página de Facebook (si está prendido y es un reel)
