@@ -17,5 +17,11 @@
   "votacion": null,
   "palabra": "DEMO",
   "portada": "portada.jpg",
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18098922122680057",
+    "permalink": "https://www.instagram.com/reel/Dgdx3jdR_MQ/",
+    "fecha": "2026-12-02T23:53:43.087Z",
+    "facebook": "https://www.facebook.com/reel/1664758948682332"
+  }
 }

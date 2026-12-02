@@ -269,6 +269,18 @@
         "¡Buenísimo! Te espero por privado con la palabra VENDEDOR."
       ],
       "palabra_clave": "VENDEDOR"
+    },
+    {
+      "nombre": "VENTA · No digas WhatsApp",
+      "link": "https://www.instagram.com/reel/Dgdx3jdR_MQ/",
+      "media_id": "18098922122680057",
+      "activo": true,
+      "frases": [
+        "¡Gracias por comentar! 🙌 Si querés ver tu WhatsApp respondiendo solo, mandame DEMO por privado.",
+        "¿Cuál te pasa más seguido? 👀 Si querés la demo de tu negocio, escribime DEMO por privado.",
+        "¡Tal cual! La 5 es la que más clientes espanta. Mandame DEMO por privado y te la muestro resuelta."
+      ],
+      "palabra_clave": "DEMO"
     }
   ],
   "facebook": {
