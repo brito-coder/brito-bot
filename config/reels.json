@@ -238,6 +238,24 @@
         "A",
         "B"
       ]
+    },
+    {
+      "nombre": "DECIDÍ VOS T3 cap 1",
+      "link": "https://www.instagram.com/reel/DgbOOZjBjjI/",
+      "media_id": "17914506123482168",
+      "activo": true,
+      "frases": [
+        "¡Voto contado! 🗳️ Lo más votado pasa en el capítulo 2.",
+        "Anotado 👀 ¿Familia o Marta? En el capítulo 2 se sabe.",
+        "¡Ese voto suma! 🔥 Activá las notificaciones para el capítulo 2.",
+        "Elegiste 😏 Veremos si la mayoría piensa igual…",
+        "¡Gracias por votar! El capítulo 2 arranca con lo que eligió la mayoría 🔔"
+      ],
+      "votacion": [
+        "A",
+        "B"
+      ],
+      "palabra_clave": "DEMO"
     }
   ],
   "facebook": {
