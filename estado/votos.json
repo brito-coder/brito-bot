@@ -9,7 +9,7 @@
     "ganador": "B",
     "votantes": 49,
     "comentarios_sin_voto": 6,
-    "contado": "2026-12-03T22:37:25.965Z"
+    "contado": "2026-12-03T22:42:27.972Z"
   },
   "18047293151831133": {
     "nombre": "¿QUÉ HARÍAS? cap 1",
@@ -21,7 +21,7 @@
     "ganador": "B",
     "votantes": 9,
     "comentarios_sin_voto": 3,
-    "contado": "2026-12-03T22:37:26.634Z"
+    "contado": "2026-12-03T22:42:28.338Z"
   },
   "17955259083083276": {
     "nombre": "DECIDÍ VOS cap 2",
@@ -33,7 +33,7 @@
     "ganador": "B",
     "votantes": 6,
     "comentarios_sin_voto": 2,
-    "contado": "2026-12-03T22:37:26.995Z"
+    "contado": "2026-12-03T22:42:28.672Z"
   },
   "18035574968903346": {
     "nombre": "¿QUÉ HARÍAS? cap 2",
@@ -45,7 +45,7 @@
     "ganador": "B",
     "votantes": 2,
     "comentarios_sin_voto": 1,
-    "contado": "2026-12-03T22:37:27.336Z"
+    "contado": "2026-12-03T22:42:28.970Z"
   },
   "18111264476576317": {
     "nombre": "DECIDÍ VOS cap 3",
@@ -57,7 +57,7 @@
     "ganador": "B",
     "votantes": 2,
     "comentarios_sin_voto": 1,
-    "contado": "2026-12-03T22:37:27.934Z"
+    "contado": "2026-12-03T22:42:29.271Z"
   },
   "17893736958458125": {
     "nombre": "¿QUÉ HARÍAS? cap 3",
@@ -69,7 +69,7 @@
     "ganador": "B",
     "votantes": 1,
     "comentarios_sin_voto": 1,
-    "contado": "2026-12-03T22:37:28.269Z"
+    "contado": "2026-12-03T22:42:29.573Z"
   },
   "18444960583199533": {
     "nombre": "DECIDÍ VOS T2 cap 1",
@@ -81,7 +81,7 @@
     "ganador": "B",
     "votantes": 32,
     "comentarios_sin_voto": 13,
-    "contado": "2026-12-03T22:37:28.768Z"
+    "contado": "2026-12-03T22:42:30.013Z"
   },
   "18241907533316461": {
     "nombre": "¿QUÉ HARÍAS? T2 cap 1",
@@ -93,7 +93,7 @@
     "ganador": "A",
     "votantes": 11,
     "comentarios_sin_voto": 1,
-    "contado": "2026-12-03T22:37:29.121Z"
+    "contado": "2026-12-03T22:42:30.312Z"
   },
   "17983796829133442": {
     "nombre": "¿QUÉ HARÍAS? T2 cap 2",
@@ -105,7 +105,7 @@
     "ganador": "A",
     "votantes": 6,
     "comentarios_sin_voto": 1,
-    "contado": "2026-12-03T22:37:29.609Z"
+    "contado": "2026-12-03T22:42:30.697Z"
   },
   "17977423794176923": {
     "nombre": "DECIDÍ VOS T2 cap 2",
@@ -117,7 +117,7 @@
     "ganador": "B",
     "votantes": 6,
     "comentarios_sin_voto": 3,
-    "contado": "2026-12-03T22:37:31.159Z"
+    "contado": "2026-12-03T22:42:31.049Z"
   },
   "17875571673645549": {
     "nombre": "DECIDÍ VOS T2 cap 3",
@@ -129,7 +129,7 @@
     "ganador": "B",
     "votantes": 9,
     "comentarios_sin_voto": 0,
-    "contado": "2026-12-03T22:37:31.540Z"
+    "contado": "2026-12-03T22:42:31.387Z"
   },
   "17914506123482168": {
     "nombre": "DECIDÍ VOS T3 cap 1",
@@ -141,6 +141,6 @@
     "ganador": "empate",
     "votantes": 0,
     "comentarios_sin_voto": 0,
-    "contado": "2026-12-03T22:37:31.732Z"
+    "contado": "2026-12-03T22:42:31.576Z"
   }
 }
