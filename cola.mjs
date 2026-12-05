@@ -40,9 +40,9 @@ for (const d of fs.readdirSync(COLA).sort()) {
   console.log(`📤 ${d} · ${tipo} (programado ${info.cuando_mendoza})`);
   try {
     let r;
-    if (tipo === 'carrusel') r = await publicarCarrusel({ igId, token, archivos: urls, caption: info.caption, prueba: PRUEBA });
+    if (tipo === 'carrusel') r = await publicarCarrusel({ igId, token, archivos: urls, caption: info.caption, prueba: PRUEBA, ia: info.ia === true });
     else if (tipo === 'historia') r = await publicarHistoria({ igId, token, archivo: urls[0], prueba: PRUEBA });
-    else r = await publicarReel({ igId, token, video: urls[0], caption: info.caption, feed: info.feed !== false, prueba: PRUEBA, portadaUrl: info.portada ? `${urlPages()}/cola/${d}/${info.portada}` : null });
+    else r = await publicarReel({ igId, token, video: urls[0], caption: info.caption, feed: info.feed !== false, prueba: PRUEBA, portadaUrl: info.portada ? `${urlPages()}/cola/${d}/${info.portada}` : null, ia: info.ia !== false });
     if (PRUEBA) continue;
 
     info.publicado = { media_id: r.mediaId, permalink: r.permalink, fecha: new Date().toISOString() };

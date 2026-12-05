@@ -48,7 +48,7 @@ try {
     console.log('Falta el video: --video <link público al .mp4> o --archivo <ruta al .mp4>');
     process.exit(1);
   }
-  const r = await publicarReel({ igId, token, video, caption, feed: !flag('--sin-feed'), prueba: flag('--prueba'), portadaMs: arg('--portada') ? Math.round(parseFloat(arg('--portada')) * 1000) : undefined });
+  const r = await publicarReel({ igId, token, video, caption, feed: !flag('--sin-feed'), prueba: flag('--prueba'), ia: !flag('--sin-ia'), portadaMs: arg('--portada') ? Math.round(parseFloat(arg('--portada')) * 1000) : undefined });
   if (flag('--facebook') && r.mediaId && !r.repetido) {
     try {
       await publicarReelFacebook({ pageId: process.env.FB_PAGE_ID, token, video, descripcion: caption });

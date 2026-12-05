@@ -6,6 +6,7 @@
 //     --bot "DECIDÍ VOS cap 2"     -> cuando salga, el bot responde sus comentarios
 //     --frases-archivo f.txt       -> frases para esas respuestas (una por línea)
 //     --votacion                   -> cuenta los votos A/B de ese reel
+//     --sin-ia                     -> no marcar «Info de IA» (los reels la llevan por defecto; carruseles solo con --ia)
 //     --portada tapa.jpg           -> portada propia del reel (cover_url)
 //     --palabra DEMO               -> palabra clave: quien la comente recibe «te escribo por privado» y a Lautaro le llega el aviso
 //     --anterior "DECIDÍ VOS cap 1" -> al capítulo anterior le cambia las respuestas a "ya salió el siguiente"
@@ -121,6 +122,7 @@ const info = {
   votacion: flag('--votacion') ? ['A', 'B'] : null,
   palabra: arg('--palabra') || null,
   portada,
+  ia: tipo === 'reel' ? !flag('--sin-ia') : flag('--ia'),
   anterior: arg('--anterior') || null,
 };
 fs.writeFileSync(path.join(dir, 'info.json'), JSON.stringify(info, null, 2) + '\n');
