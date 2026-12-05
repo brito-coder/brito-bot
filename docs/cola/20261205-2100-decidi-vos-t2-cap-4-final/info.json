@@ -1,0 +1,25 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-06T00:00:00.000Z",
+  "cuando_mendoza": "2026-12-05 21:00",
+  "caption": "DECIDÍ VOS · TEMPORADA 2 · FINAL 🥐\nGanó la B: le tendiste una trampa a Lucas con un pedido falso de «300 faxturas», con equis a propósito. Esa noche apareció otra cuenta falsa… y publicó tu pedido con la equis. Lucas no era el estafador: un tal Diego le pagaba $5.000 por cada foto de la cuadra «para ayudarte con las redes».\n\nÚltima votación de la temporada:\n🅰️ Lo perdonás y lo sumás a cuidar la cuenta con vos\n🅱️ Lo echás: la confianza no se amasa dos veces\n\n¿A o B? Te leo abajo.\nY si querés que tus clientes te encuentren a vos y no a una cuenta falsa, comentá DEMO y te muestro cómo quedaría tu negocio.\nHistoria ficticia.\n\n#emprendedoresargentinos #historiasinteractivas #comerciolocal #panaderia #tudecides",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "DECIDÍ VOS T2 cap 4 final",
+  "frases": [
+    "¡Voto contado! 🗳️ Gracias por seguir la temporada 2 hasta el final.",
+    "Anotado 👀 ¿Perdonar o echar? Es la votación más pareja de la temporada.",
+    "¡Ese voto suma! 🔥 Se viene la temporada 3, activá las notificaciones.",
+    "Elegiste 😏 Veremos si la mayoría piensa igual…"
+  ],
+  "votacion": [
+    "A",
+    "B"
+  ],
+  "palabra": "DEMO",
+  "portada": null,
+  "anterior": "DECIDÍ VOS T2 cap 3"
+}
