@@ -228,11 +228,9 @@
       "media_id": "17875571673645549",
       "activo": true,
       "frases": [
-        "¡Voto contado! 🗳️ El lunes a las 21 h sale el capítulo 4 con lo que eligió la mayoría.",
-        "Anotado 👀 ¿Lo encarás o le tendés la trampa? El lunes se sabe.",
-        "¡Ese voto suma! 🔥 Capítulo 4 el lunes a las 21 h.",
-        "Elegiste 😏 Veremos si la mayoría piensa igual…",
-        "¡Gracias por votar! Activá las notificaciones para no perderte el capítulo 4 🔔"
+        "¡Ya salió el capítulo siguiente! 👀 Lo encontrás en el perfil.",
+        "Llegaste tarde a votar 😅 pero ya está la continuación en el perfil.",
+        "¡Gracias! El capítulo nuevo ya está en el perfil 🔥"
       ],
       "votacion": [
         "A",
@@ -294,6 +292,23 @@
         "¡Buenísimo! Te espero por privado con la palabra VENDEDOR."
       ],
       "palabra_clave": "VENDEDOR"
+    },
+    {
+      "nombre": "DECIDÍ VOS T2 cap 4 final",
+      "link": "https://www.instagram.com/reel/DgltbA5hu13/",
+      "media_id": "17902805223398175",
+      "activo": true,
+      "frases": [
+        "¡Voto contado! 🗳️ Gracias por seguir la temporada 2 hasta el final.",
+        "Anotado 👀 ¿Perdonar o echar? Es la votación más pareja de la temporada.",
+        "¡Ese voto suma! 🔥 Se viene la temporada 3, activá las notificaciones.",
+        "Elegiste 😏 Veremos si la mayoría piensa igual…"
+      ],
+      "votacion": [
+        "A",
+        "B"
+      ],
+      "palabra_clave": "DEMO"
     }
   ],
   "facebook": {
