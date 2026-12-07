@@ -18,5 +18,11 @@
   "palabra": "TICKET",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "17981181638932443",
+    "permalink": "https://www.instagram.com/reel/Dgqo9RRhQl0/",
+    "fecha": "2026-12-07T23:46:09.031Z",
+    "facebook": "https://www.facebook.com/reel/1195394566388296"
+  }
 }
