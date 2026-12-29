@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-05T19:00:00.000Z",
+  "cuando_mendoza": "2027-01-05 16:00",
+  "caption": "Una cosa empuja a la otra. La marca al Instagram, el Instagram a los reels, los reels a los anuncios, y así hasta las doce.\n\nLo difícil es empujar la primera. Esa la empujamos nosotros, y las otras once también.\n\nPlan Despreocupate, $147.000 por mes.\n\nComentá FICHAS y te contamos por privado por dónde arrancar.\n\n#comerciantes #mendoza #marketingdigital #negocios",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto domino",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "FICHAS",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
