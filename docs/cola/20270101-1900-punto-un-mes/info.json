@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-01T22:00:00.000Z",
+  "cuando_mendoza": "2027-01-01 19:00",
+  "caption": "Así se ve un mes de tu negocio cuando alguien se ocupa.\n\nReels y diseños repartidos en el calendario, los anuncios armados, la web, Google Maps al día, el WhatsApp contestando y los turnos anotados. A fin de mes, un informe para que sepas cómo viene todo.\n\nY vos, en tu mostrador. Plan Despreocupate, $147.000 por mes.\n\nComentá PLAN y armamos el tuyo.\n\n#comerciantes #mendoza #marketingdigital #redessociales",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto un-mes",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "PLAN",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
