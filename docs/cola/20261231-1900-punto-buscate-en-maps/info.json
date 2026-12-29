@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-31T22:00:00.000Z",
+  "cuando_mendoza": "2026-12-31 19:00",
+  "caption": "Hacé la prueba: abrí Google Maps y buscá lo que vendés, sin poner el nombre de tu negocio. ¿Apareciste?\n\nDejar tu ficha al día es una de las doce cosas que hacemos. Las otras: tu marca, tu Instagram, tus reels, tus diseños, tus anuncios, tu web, tu WhatsApp que contesta solo, los turnos, el seguimiento al que no compró, el cartel de reseñas y un informe por mes.\n\nTodo junto es el plan Despreocupate: $147.000 por mes.\n\nComentá PRUEBA y miramos tu ficha por privado.\n\n#comerciantes #mendoza #marketingdigital #googlemaps",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto buscate-en-maps",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "PRUEBA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
