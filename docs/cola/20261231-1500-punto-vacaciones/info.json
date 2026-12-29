@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-31T18:00:00.000Z",
+  "cuando_mendoza": "2026-12-31 15:00",
+  "caption": "¿Te vas de vacaciones y el WhatsApp del local se va con vos en la valija?\n\nLos mensajes contestados, los turnos anotados y los reels publicados mientras vos descansás.\n\nEso hacemos con el plan Despreocupate: $147.000 por mes.\n\nComentá PLAYA y te mostramos por privado cómo contesta solo.\n\n#comerciantes #mendoza #vacaciones #whatsappbusiness #marketingdigital",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto vacaciones",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "PLAYA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
