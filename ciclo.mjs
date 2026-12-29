@@ -1,15 +1,15 @@
-// brito-bot · vuelta completa del bot, repetida cada 5 minutos durante ~55 minutos.
+// brito-bot · vuelta completa del bot, repetida cada 5 minutos durante ~5 h 40 min.
 // GitHub solo arranca el bot más o menos una vez por hora (aunque se le pida cada 5 min),
-// así que cada arranque se queda trabajando casi una hora.
+// así que cada arranque se queda trabajando ~5 h 40 min.
 //   node ciclo.mjs          -> una sola vuelta
-//   node ciclo.mjs --loop   -> vueltas cada 5 min hasta completar ~55 min
+//   node ciclo.mjs --loop   -> vueltas cada 5 min hasta completar ~5 h 40 min
 import { execFileSync } from 'node:child_process';
 import { RAIZ } from './lib/graph.mjs';
 
 const PASOS = ['cola.mjs', 'clientes.mjs', 'comentarios.mjs', 'votos.mjs', 'facebook.mjs'];
 const LOOP = process.argv.includes('--loop');
 const inicio = Date.now();
-const DURACION = 55 * 60 * 1000;
+const DURACION = 340 * 60 * 1000;
 const CADA = 5 * 60 * 1000;
 const sh = (cmd, args, opts = {}) => execFileSync(cmd, args, { cwd: RAIZ, stdio: 'inherit', ...opts });
 

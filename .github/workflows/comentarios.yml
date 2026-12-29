@@ -1,7 +1,7 @@
 name: brito-bot (cola, clientes, comentarios y votos)
 on:
   schedule:
-    - cron: '*/20 * * * *'   # GitHub lo arranca más o menos cada hora; cada arranque trabaja ~55 min
+    - cron: '*/20 * * * *'   # GitHub lo arranca más o menos cada hora; cada arranque trabaja ~5 h 40 min
   workflow_dispatch: {}
 concurrency:
   group: brito-bot-ciclo
@@ -12,7 +12,7 @@ permissions:
 jobs:
   bot:
     runs-on: ubuntu-latest
-    timeout-minutes: 62
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
