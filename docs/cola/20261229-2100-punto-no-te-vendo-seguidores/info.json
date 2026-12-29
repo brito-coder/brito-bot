@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-30T00:00:00.000Z",
+  "cuando_mendoza": "2026-12-29 21:00",
+  "caption": "No te vendo seguidores. Con seguidores no se paga el alquiler.\n\nTe armo el camino: el reel que te muestra, la web que explica, el WhatsApp que contesta y la reseña que lee el próximo.\n\nNo te prometo un número, porque nadie lo puede saber. Te prometo el trabajo, todos los meses, y un informe con lo que se hizo.\n\nComentá CAMINO y vemos por privado qué parte te falta.\n\n#comerciantes #mendoza #marketingdigital #redessociales",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto no-te-vendo-seguidores",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "CAMINO",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
