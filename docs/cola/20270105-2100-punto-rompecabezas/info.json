@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-06T00:00:00.000Z",
+  "cuando_mendoza": "2027-01-05 21:00",
+  "caption": "¿Qué pieza le falta a tu negocio? A veces es la web, a veces los reels, a veces que alguien conteste el WhatsApp.\n\nCuando están las doce, se ve el dibujo completo.\n\nLas ponemos nosotros: tu marca, tu Instagram, tus reels, tus diseños, tus anuncios, tu web, tu Google Maps, tu WhatsApp, los turnos, el seguimiento, las reseñas y el informe. $147.000 por mes, plan Despreocupate.\n\nComentá PIEZAS y vemos por privado cuál te falta.\n\n#comerciantes #mendoza #marketingdigital #negocios",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto rompecabezas",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "PIEZAS",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
