@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-02T19:00:00.000Z",
+  "cuando_mendoza": "2027-01-02 16:00",
+  "caption": "Te ponés con el Instagram y se te acumula el WhatsApp. Contestás el WhatsApp y hace dos semanas que no publicás.\n\nPrendés uno y se apaga otro, porque sos una sola persona.\n\nNosotros prendemos los doce y quedan prendidos. Plan Despreocupate, $147.000 por mes.\n\nComentá LUZ y te contamos por privado.\n\n#comerciantes #mendoza #marketingdigital #redessociales",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto las-luces",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "LUZ",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
