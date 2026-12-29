@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-03T13:00:00.000Z",
+  "cuando_mendoza": "2027-01-03 10:00",
+  "caption": "Tu negocio tiene 12 pisos. ¿Cuántos estás usando?\n\nEn planta baja está tu local. Arriba están tu marca, tu Instagram, los reels, los diseños, los anuncios, la web, Google Maps, el WhatsApp, los turnos, el seguimiento, las reseñas y el informe.\n\nTe armamos los doce por $147.000 por mes. Plan Despreocupate.\n\nComentá SUBIR y vemos por privado en qué piso estás.\n\n#comerciantes #mendoza #marketingdigital #negocios",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto doce-pisos",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "SUBIR",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
