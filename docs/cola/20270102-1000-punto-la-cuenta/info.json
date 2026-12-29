@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-02T13:00:00.000Z",
+  "cuando_mendoza": "2027-01-02 10:00",
+  "caption": "$147.000 por mes, ¿por una sola cosa? No, son doce. Hacé la cuenta.\n\nTe da $12.250 por mes cada una: marca, Instagram, reels, diseños, anuncios, web, Google Maps, WhatsApp, turnos, seguimiento, reseñas e informe.\n\nVan todas juntas, en un solo plan: el Despreocupate.\n\nComentá CUENTA y te contamos por privado qué incluye cada una.\n\n#comerciantes #mendoza #marketingdigital #negocios",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto la-cuenta",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "CUENTA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
