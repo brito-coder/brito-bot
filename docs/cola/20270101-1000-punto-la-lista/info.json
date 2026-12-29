@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-01T13:00:00.000Z",
+  "cuando_mendoza": "2027-01-01 10:00",
+  "caption": "Arreglar el logo, grabar reels, tener página web, contestar el WhatsApp… ¿Cuántos años hace que está en tu lista?\n\nNo es falta de ganas. Es que ya tenés un local que atender.\n\nEste año la lista la hacemos nosotros, las doce cosas: $147.000 por mes, plan Despreocupate.\n\nComentá LISTA y vemos por privado cuál arrancamos primero.\n\n#comerciantes #mendoza #marketingdigital #emprendedores",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto la-lista",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "LISTA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
