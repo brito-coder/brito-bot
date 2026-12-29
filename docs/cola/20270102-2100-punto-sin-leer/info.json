@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-03T00:00:00.000Z",
+  "cuando_mendoza": "2027-01-02 21:00",
+  "caption": "Así está el WhatsApp de un negocio un sábado a la noche. El que pregunta no espera hasta el lunes.\n\nNosotros lo dejamos contestando solo: responde, anota el turno y te avisa.\n\nY eso es solo una parte. También hacemos tu marca, tu Instagram, tus reels, tus diseños, tus anuncios, tu web, tu Google Maps y el seguimiento al que no compró. Las doce cosas, $147.000 por mes.\n\nComentá SOLO y te lo mostramos funcionando.\n\n#comerciantes #mendoza #whatsappbusiness #ventas",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto sin-leer",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "SOLO",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
