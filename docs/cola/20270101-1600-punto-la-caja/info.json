@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-01T19:00:00.000Z",
+  "cuando_mendoza": "2027-01-01 16:00",
+  "caption": "¿Qué entra en $147.000 por mes?\n\nTu marca, tu Instagram, 6 reels grabados y editados, 6 diseños, una campaña de anuncios armada, tu página web, tu Google Maps, el WhatsApp que contesta solo, los turnos, el seguimiento al que no compró, el cartel de reseñas y un informe por mes.\n\nEntra todo.\n\nComentá CAJA y te contamos por privado.\n\n#comerciantes #mendoza #marketingdigital #negocios",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto la-caja",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "CAJA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
