@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-31T13:00:00.000Z",
+  "cuando_mendoza": "2026-12-31 10:00",
+  "caption": "Un cliente nuevo no aparece de la nada: hace un camino. Mirá los 8 pasos.\n\nVe tu reel, le llega tu anuncio, entra a tu web, te escribe, le contestan, compra y deja su reseña. Y si no compró, le volvemos a escribir.\n\nSi falta un paso, ahí se corta. Nosotros armamos el camino completo.\n\nComentá CLIENTE y vemos por privado qué paso le falta a tu negocio.\n\n#comerciantes #mendoza #marketingdigital #ventas",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto pelotita",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "CLIENTE",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
