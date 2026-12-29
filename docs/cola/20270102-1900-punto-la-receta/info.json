@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-02T22:00:00.000Z",
+  "cuando_mendoza": "2027-01-02 19:00",
+  "caption": "La receta de un negocio al día: tu marca, 6 reels, 6 diseños, una campaña de anuncios, una página web, Google Maps, un WhatsApp que contesta solo y unas cosas más.\n\nSon doce ingredientes y los ponemos todos nosotros. Vos, servite.\n\nPlan Despreocupate, $147.000 por mes.\n\nComentá RECETA y te la pasamos por privado.\n\n#comerciantes #mendoza #marketingdigital #gastronomia",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto la-receta",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "RECETA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
