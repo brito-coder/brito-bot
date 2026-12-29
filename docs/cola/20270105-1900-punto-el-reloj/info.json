@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-05T22:00:00.000Z",
+  "cuando_mendoza": "2027-01-05 19:00",
+  "caption": "Tu negocio no para nunca. Vos, en algún momento, sí.\n\nA la 1 la marca, a las 2 el Instagram, a las 3 los reels… Dimos toda la vuelta y son doce: tu marca, tu Instagram, tus reels, tus diseños, tus anuncios, tu web, tu Google Maps, tu WhatsApp, los turnos, el seguimiento, las reseñas y el informe.\n\nLas hacemos nosotros. Plan Despreocupate, $147.000 por mes.\n\nComentá RELOJ y te contamos por privado.\n\n#comerciantes #mendoza #marketingdigital #redessociales",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto el-reloj",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "RELOJ",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
