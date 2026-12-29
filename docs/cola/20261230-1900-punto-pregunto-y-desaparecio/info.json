@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-30T22:00:00.000Z",
+  "cuando_mendoza": "2026-12-30 19:00",
+  "caption": "Te preguntó el precio y desapareció. No siempre es un no.\n\nA veces se distrajo o lo dejó para después, y nadie le volvió a escribir.\n\nCon nosotros queda anotado quién preguntó y qué quería, y recibe otro mensaje de tu negocio.\n\nComentá VOLVER y te mostramos por privado cómo funciona.\n\n#comerciantes #mendoza #marketingdigital #ventas",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto pregunto-y-desaparecio",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "VOLVER",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
