@@ -2,7 +2,7 @@
 
 Esto lo tenés que hacer **vos**, porque pide entrar con tu Facebook. Claude te va guiando en el navegador, pero **la contraseña la escribís siempre vos**. Tarda unos 10 minutos.
 
-Antes de empezar, fijate que la página de Facebook **«Brito»** ([facebook.com/Brito.redes](https://facebook.com/Brito.redes)) esté conectada a **@brito.redes**. Ya lo está, porque Metricool y ManyChat la usan.
+Antes de empezar, fijate que la página de Facebook **«Brito»** ([facebook.com/Brito.redes](https://facebook.com/Brito.redes)) esté conectada a **@brito.com.ar**. Ya lo está, porque Metricool y ManyChat la usan.
 
 ---
 
@@ -33,7 +33,7 @@ La app queda en **modo desarrollo**, y está bien que quede así. En ese modo so
    - `pages_read_engagement`: Meta lo pide para poder leer Instagram a través de la página.
    - `business_management`: hace falta si la página está dentro de un portfolio comercial.
 5. Tocá **Generate Access Token**. Se abre una ventanita de Facebook:
-   - Elegí **la página Brito** (no AOQUE) y **la cuenta @brito.redes**.
+   - Elegí **la página Brito** (no AOQUE) y **la cuenta @brito.com.ar**.
    - Dejá tildados todos los permisos y tocá **Guardar** o **Continuar**.
 6. Arriba aparece un texto largo que empieza con `EAA…`. Ese es el token **corto**: dura 1 hora.
 
@@ -55,7 +55,7 @@ cd ~/Desktop/Brito/brito-bot && node configurar.mjs
 El programa hace tres cosas con ese token:
 
 - Busca la página Brito y saca de ahí un **token de página**. Ese no vence mientras no cambies la contraseña de Facebook ni le quites permisos a la app.
-- Encuentra el número interno de @brito.redes.
+- Encuentra el número interno de @brito.com.ar.
 - Guarda las dos cosas en tu Mac (archivo `.env`) y en GitHub, como "secret" que nadie puede ver.
 
 Listo, no hay que hacer nada más. 🎉

@@ -1,4 +1,4 @@
-// brito-bot · informe semanal de métricas de los reels de @brito.redes.
+// brito-bot · informe semanal de métricas de los reels de @brito.com.ar.
 // Escribe informes/AAAA-MM-DD.md. En GitHub, además, abre un "issue" con el informe
 // (te llega por mail) — lo hace el workflow "Informe semanal".
 //

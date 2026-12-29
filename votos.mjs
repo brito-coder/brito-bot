@@ -4,7 +4,7 @@
 //   node votos.mjs                 -> cuenta todos y guarda estado/votos.json
 //   node votos.mjs "DECIDÍ VOS"    -> muestra solo los reels cuyo nombre contenga eso
 //
-// Reglas: un voto por persona (vale el último que dejó), no cuenta los de @brito.redes,
+// Reglas: un voto por persona (vale el último que dejó), no cuenta los de @brito.com.ar,
 // y si un comentario nombra las dos opciones no cuenta para ninguna.
 import { credenciales, graph, todo, leerJSON, escribirJSON, shortcodeDe } from './lib/graph.mjs';
 

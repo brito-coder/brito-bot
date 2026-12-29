@@ -1,4 +1,4 @@
-// brito-bot · publica un reel YA en @brito.redes por la API oficial (sin límite de Metricool).
+// brito-bot · publica un reel YA en @brito.com.ar por la API oficial (sin límite de Metricool).
 // Para dejarlo programado para más tarde usá programar.mjs.
 //
 // Uso:

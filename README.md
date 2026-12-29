@@ -1,6 +1,6 @@
 # brito-bot 🤖
 
-Herramienta gratis para **@brito.redes** que reemplaza ManyChat y Metricool:
+Herramienta gratis para **@brito.com.ar** que reemplaza ManyChat y Metricool:
 
 1. **Responde en público los comentarios** de los reels que vos elijas (lo que ManyChat Free dejó de hacer después de los 25 contactos por mes).
 2. **Publica reels en Instagram**, ya o **programados para una hora**, sin el límite de 20 posteos por mes de Metricool.

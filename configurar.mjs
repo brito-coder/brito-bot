@@ -3,7 +3,7 @@
 // Uso: node configurar.mjs   y pegá el token largo cuando lo pida.
 //
 // Con el token de USUARIO de larga duración busca la página «Brito», saca su token de página
-// (ese no vence mientras no cambies la contraseña ni quites permisos) y el id de @brito.redes.
+// (ese no vence mientras no cambies la contraseña ni quites permisos) y el id de @brito.com.ar.
 // Lo guarda en .env (solo en esta Mac) y en los "secrets" de GitHub, para que el bot corra solo.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -61,10 +61,10 @@ const paginas = await graph(
   userToken,
 );
 const pagina =
-  paginas.data.find((p) => p.instagram_business_account?.username === 'brito.redes') ||
+  paginas.data.find((p) => ['brito.com.ar', 'brito.redes'].includes(p.instagram_business_account?.username)) ||
   paginas.data.find((p) => /brito/i.test(p.name) && p.instagram_business_account);
 if (!pagina) {
-  console.log('❌ No encontré la página «Brito» conectada a @brito.redes. Páginas que veo:');
+  console.log('❌ No encontré la página «Brito» conectada a @brito.com.ar. Páginas que veo:');
   for (const p of paginas.data) console.log(`   - ${p.name} (Instagram: ${p.instagram_business_account?.username || 'ninguno'})`);
   process.exit(1);
 }
