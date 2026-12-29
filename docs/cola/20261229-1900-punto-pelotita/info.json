@@ -18,5 +18,11 @@
   "palabra": "CLIENTE",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18115874672214036",
+    "permalink": "https://www.instagram.com/reel/DhjGgEFu9_Y/",
+    "fecha": "2026-12-29T22:01:39.331Z",
+    "facebook": "https://www.facebook.com/reel/2055411022510523"
+  }
 }
