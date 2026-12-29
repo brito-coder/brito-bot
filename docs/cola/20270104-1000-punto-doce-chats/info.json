@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-04T13:00:00.000Z",
+  "cuando_mendoza": "2027-01-04 10:00",
+  "caption": "El del logo, la de los reels, el de la web, el de los anuncios, el del WhatsApp… Para tener todo andando terminás hablando con doce.\n\nO hablás con uno.\n\nNosotros hacemos las doce cosas en un solo plan: el Despreocupate, $147.000 por mes.\n\nComentá EQUIPO y te contamos por privado.\n\n#comerciantes #mendoza #marketingdigital #redessociales",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto doce-chats",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "EQUIPO",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
