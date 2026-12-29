@@ -321,6 +321,18 @@
         "¡Buena pregunta! Te respondo por privado: mandame TICKET y lo vemos para tu caso."
       ],
       "palabra_clave": "TICKET"
+    },
+    {
+      "nombre": "punto suspensivos",
+      "link": "https://www.instagram.com/reel/DhiyXeJieNt/",
+      "media_id": "18036893411857066",
+      "activo": true,
+      "frases": [
+        "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+        "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+        "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+      ],
+      "palabra_clave": "LISTO"
     }
   ],
   "facebook": {

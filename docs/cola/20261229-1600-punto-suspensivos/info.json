@@ -18,5 +18,11 @@
   "palabra": "LISTO",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18036893411857066",
+    "permalink": "https://www.instagram.com/reel/DhiyXeJieNt/",
+    "fecha": "2026-12-29T19:06:20.308Z",
+    "facebook": "https://www.facebook.com/reel/2435729633915614"
+  }
 }
