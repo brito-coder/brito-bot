@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-04T00:00:00.000Z",
+  "cuando_mendoza": "2027-01-03 21:00",
+  "caption": "Hacé la prueba: abrí Google Maps y buscá lo que vendés, sin poner el nombre de tu negocio. ¿Apareciste?\n\nEs lo que hace mucha gente antes de salir de su casa: mira quién está cerca, cuántas reseñas tiene y elige.\n\nNosotros dejamos tu ficha al día y te damos un cartel para que pedir la reseña sea apoyar el celular.\n\nComentá PRUEBA y miramos tu ficha por privado.\n\n#comerciantes #mendoza #marketingdigital #googlemaps",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto buscate-en-maps",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "PRUEBA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
