@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2026-12-29T19:00:00.000Z",
+  "cuando_mendoza": "2026-12-29 16:00",
+  "caption": "«Después de las fiestas arranco con el Instagram del local.» ¿Cuántas veces lo dijiste este año?\n\nEntre abrir, atender y cerrar la caja, publicar siempre queda para mañana. No es falta de ganas, es falta de manos.\n\nNosotros nos ocupamos de tu marca, tus reels, tu web y tu WhatsApp. Vos atendé tu local.\n\nComentá LISTO y te contamos por privado cómo arrancamos.\n\n#comerciantes #mendoza #marketingdigital #emprendedores",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto suspensivos",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "LISTO",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
