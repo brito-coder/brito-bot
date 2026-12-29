@@ -9,11 +9,14 @@ concurrency:
 permissions:
   contents: write
   issues: write
+  actions: write   # para que cada corrida pueda lanzar la siguiente
 jobs:
   bot:
     runs-on: ubuntu-latest
     timeout-minutes: 355
     steps:
+      - name: Anotar la hora de inicio
+        run: echo "INICIO=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
@@ -28,3 +31,14 @@ jobs:
           git config user.name "brito-bot"
           git config user.email "brito-bot@users.noreply.github.com"
           node ciclo.mjs --loop
+      - name: Lanzar la siguiente corrida
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Freno: si duró menos de 30 min, algo anduvo mal; no se relanza y queda para el cron
+          DURO=$(( $(date +%s) - INICIO ))
+          if [ "$DURO" -ge 1800 ]; then
+            gh workflow run comentarios.yml --ref main -R "$GITHUB_REPOSITORY"
+          else
+            echo "Duró solo ${DURO}s: no lanzo otra, queda para el cron."
+          fi
