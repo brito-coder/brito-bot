@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-02T00:00:00.000Z",
+  "cuando_mendoza": "2027-01-01 21:00",
+  "caption": "23:47. Cerraste el local hace rato y estás buscando en Google cómo hacer un reel.\n\nDespués, cuánto sale una página web. Después, cómo salir en Google Maps. Y mañana abrís temprano.\n\nLas doce cosas las hacemos nosotros. Plan Despreocupate, $147.000 por mes. Vos, dormí.\n\nComentá BUSCAR y te contamos por privado.\n\n#comerciantes #mendoza #marketingdigital #emprendedores",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto la-busqueda",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "BUSCAR",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
