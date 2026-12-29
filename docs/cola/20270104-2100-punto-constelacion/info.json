@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-05T00:00:00.000Z",
+  "cuando_mendoza": "2027-01-04 21:00",
+  "caption": "Sueltas, son doce cosas. Juntas, son un negocio.\n\nUn reel sin web se corta. Una web sin WhatsApp que conteste, también. Por eso las hacemos todas y conectadas: tu marca, tu Instagram, tus reels, tus diseños, tus anuncios, tu web, tu Google Maps, tu WhatsApp, los turnos, el seguimiento, las reseñas y el informe.\n\nPlan Despreocupate, $147.000 por mes.\n\nComentá JUNTAS y te contamos por privado cómo se conectan en tu caso.\n\n#comerciantes #mendoza #marketingdigital #marketing",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto constelacion",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "JUNTAS",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
