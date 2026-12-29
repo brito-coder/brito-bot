@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-04T00:00:00.000Z",
+  "cuando_mendoza": "2027-01-03 21:00",
+  "caption": "Con el Instagram solo, te arreglás. Le sumás el WhatsApp, los reels, la web, los turnos… y encima tenés que atender.\n\nSoltá. No hace falta que las tengas todas en el aire.\n\nAgarramos nosotros las doce: tu marca, tu Instagram, tus reels, tus diseños, tus anuncios, tu web, tu Google Maps, tu WhatsApp, los turnos, el seguimiento, las reseñas y el informe. $147.000 por mes, plan Despreocupate.\n\nComentá SOLTAR y te contamos por privado.\n\n#comerciantes #mendoza #marketingdigital #negocios",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto malabares",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "SOLTAR",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
