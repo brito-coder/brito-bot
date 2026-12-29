@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-05T13:00:00.000Z",
+  "cuando_mendoza": "2027-01-05 10:00",
+  "caption": "¿Contestaste? ¿Grabaste? ¿Pediste la reseña? ¿Publicaste? ¿De cuál te olvidaste hoy?\n\nEs normal: son doce cosas y vos estás atendiendo.\n\nNosotros no nos olvidamos de ninguna. Plan Despreocupate, $147.000 por mes, las doce.\n\nComentá MEMORIA y te contamos por privado.\n\n#comerciantes #mendoza #marketingdigital #emprendedores",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto memotest",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "MEMORIA",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
