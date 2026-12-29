@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-04T19:00:00.000Z",
+  "cuando_mendoza": "2027-01-04 16:00",
+  "caption": "¿Qué te llevás por $147.000 por mes? Te pasamos el ticket.\n\nMarca, logo y colores. Instagram completo. 6 reels grabados y editados. 6 diseños. Armado de 1 campaña. Página web con dominio. Google Maps al día. WhatsApp que contesta solo. Turnos y pedidos. Seguimiento. Cartel para reseñas. Informe del mes.\n\nTodo en un solo ticket: plan Despreocupate.\n\nComentá TICKET y te lo explicamos por privado.\n\n#comerciantes #mendoza #marketingdigital #negocios",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto el-ticket",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "TICKET",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
