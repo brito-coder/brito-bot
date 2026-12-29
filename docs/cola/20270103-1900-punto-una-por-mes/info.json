@@ -1,0 +1,22 @@
+{
+  "tipo": "reel",
+  "cuando": "2027-01-03T22:00:00.000Z",
+  "cuando_mendoza": "2027-01-03 19:00",
+  "caption": "¿Y si hacés una cosa por mes? En enero el logo, en febrero el Instagram, en marzo los reels…\n\nTerminás en diciembre, si no se te cruza nada en el medio.\n\nNosotros arrancamos con las doce ahora. Plan Despreocupate, $147.000 por mes.\n\nComentá ENERO y te contamos por privado cómo empezamos.\n\n#comerciantes #mendoza #marketingdigital #emprendedores",
+  "archivos": [
+    "video.mp4"
+  ],
+  "feed": true,
+  "facebook": true,
+  "bot": "punto una-por-mes",
+  "frases": [
+    "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+    "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+    "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+  ],
+  "votacion": null,
+  "palabra": "ENERO",
+  "portada": "portada.jpg",
+  "ia": true,
+  "anterior": null
+}
