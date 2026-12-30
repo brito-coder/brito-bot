@@ -381,6 +381,18 @@
         "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
       ],
       "palabra_clave": "HORAS"
+    },
+    {
+      "nombre": "punto pregunto-y-desaparecio",
+      "link": "https://www.instagram.com/reel/DhlrmyChcY6/",
+      "media_id": "18022579889975492",
+      "activo": true,
+      "frases": [
+        "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+        "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+        "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+      ],
+      "palabra_clave": "VOLVER"
     }
   ],
   "facebook": {
