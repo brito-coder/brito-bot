@@ -369,6 +369,18 @@
         "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
       ],
       "palabra_clave": "NOSOTROS"
+    },
+    {
+      "nombre": "punto 168-horas",
+      "link": "https://www.instagram.com/reel/DhlXAFqhFLR/",
+      "media_id": "17931593001201531",
+      "activo": true,
+      "frases": [
+        "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+        "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+        "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+      ],
+      "palabra_clave": "HORAS"
     }
   ],
   "facebook": {

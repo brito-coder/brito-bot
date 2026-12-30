@@ -18,5 +18,11 @@
   "palabra": "HORAS",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "17931593001201531",
+    "permalink": "https://www.instagram.com/reel/DhlXAFqhFLR/",
+    "fecha": "2026-12-30T19:04:31.470Z",
+    "facebook": "https://www.facebook.com/reel/2250916512462851"
+  }
 }
