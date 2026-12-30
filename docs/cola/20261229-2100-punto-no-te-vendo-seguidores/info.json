@@ -18,5 +18,11 @@
   "palabra": "CAMINO",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "17981947146183338",
+    "permalink": "https://www.instagram.com/reel/DhjUMy5AK-O/",
+    "fecha": "2026-12-30T00:01:09.742Z",
+    "facebook": "https://www.facebook.com/reel/1170490432256468"
+  }
 }

@@ -345,6 +345,18 @@
         "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
       ],
       "palabra_clave": "CLIENTE"
+    },
+    {
+      "nombre": "punto no-te-vendo-seguidores",
+      "link": "https://www.instagram.com/reel/DhjUMy5AK-O/",
+      "media_id": "17981947146183338",
+      "activo": true,
+      "frases": [
+        "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+        "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+        "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+      ],
+      "palabra_clave": "CAMINO"
     }
   ],
   "facebook": {
