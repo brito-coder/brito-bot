@@ -18,5 +18,11 @@
   "palabra": "TURNO",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18124577438112070",
+    "permalink": "https://www.instagram.com/reel/Dhl5ajoNfBd/",
+    "fecha": "2026-12-31T00:05:00.210Z",
+    "facebook": "https://www.facebook.com/reel/2316941948865969"
+  }
 }
