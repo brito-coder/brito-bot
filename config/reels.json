@@ -417,6 +417,18 @@
         "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
       ],
       "palabra_clave": "ABRIR"
+    },
+    {
+      "nombre": "punto vacaciones",
+      "link": "https://www.instagram.com/reel/Dhn0s03B8PB/",
+      "media_id": "17927579232526772",
+      "activo": true,
+      "frases": [
+        "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+        "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+        "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+      ],
+      "palabra_clave": "PLAYA"
     }
   ],
   "facebook": {

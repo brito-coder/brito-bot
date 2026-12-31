@@ -18,5 +18,11 @@
   "palabra": "PLAYA",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "17927579232526772",
+    "permalink": "https://www.instagram.com/reel/Dhn0s03B8PB/",
+    "fecha": "2026-12-31T18:02:26.532Z",
+    "facebook": "https://www.facebook.com/reel/1505103855058835"
+  }
 }
