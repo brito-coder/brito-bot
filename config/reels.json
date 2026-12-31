@@ -429,6 +429,18 @@
         "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
       ],
       "palabra_clave": "PLAYA"
+    },
+    {
+      "nombre": "punto gracias",
+      "link": "https://www.instagram.com/reel/DhoCcRmC3RH/",
+      "media_id": "18114634121339540",
+      "activo": true,
+      "frases": [
+        "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+        "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+        "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+      ],
+      "palabra_clave": "RESEÑA"
     }
   ],
   "facebook": {

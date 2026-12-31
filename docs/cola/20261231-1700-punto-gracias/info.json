@@ -18,5 +18,11 @@
   "palabra": "RESEÑA",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18114634121339540",
+    "permalink": "https://www.instagram.com/reel/DhoCcRmC3RH/",
+    "fecha": "2026-12-31T20:02:40.045Z",
+    "facebook": "https://www.facebook.com/reel/1501547962142599"
+  }
 }
