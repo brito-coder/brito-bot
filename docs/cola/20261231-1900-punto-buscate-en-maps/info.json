@@ -18,5 +18,11 @@
   "palabra": "PRUEBA",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18126703819941012",
+    "permalink": "https://www.instagram.com/reel/DhoQK5inzTM/",
+    "fecha": "2026-12-31T22:02:43.616Z",
+    "facebook": "https://www.facebook.com/reel/1033375116514387"
+  }
 }
