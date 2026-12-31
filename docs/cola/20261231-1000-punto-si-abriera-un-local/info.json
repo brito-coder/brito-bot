@@ -18,5 +18,11 @@
   "palabra": "ABRIR",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18124884626102115",
+    "permalink": "https://www.instagram.com/reel/DhnSSAmMXZx/",
+    "fecha": "2026-12-31T13:01:33.025Z",
+    "facebook": "https://www.facebook.com/reel/1187401477398337"
+  }
 }
