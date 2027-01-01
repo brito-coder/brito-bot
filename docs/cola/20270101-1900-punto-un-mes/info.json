@@ -18,5 +18,11 @@
   "palabra": "PLAN",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18117325511270469",
+    "permalink": "https://www.instagram.com/reel/Dhq016oIEzK/",
+    "fecha": "2027-01-01T22:01:14.340Z",
+    "facebook": "https://www.facebook.com/reel/4189485511356259"
+  }
 }
