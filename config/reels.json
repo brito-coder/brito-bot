@@ -465,6 +465,18 @@
         "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
       ],
       "palabra_clave": "LISTA"
+    },
+    {
+      "nombre": "punto la-caja",
+      "link": "https://www.instagram.com/reel/DhqguzAunmG/",
+      "media_id": "17908048971674589",
+      "activo": true,
+      "frases": [
+        "¡Gracias por pasarte, {usuario}! Cualquier duda, escribinos por privado.",
+        "¡Gracias por comentar, {usuario}! Contanos qué negocio tenés.",
+        "¡Gracias, {usuario}! Si querés que miremos tu negocio, escribinos por privado."
+      ],
+      "palabra_clave": "CAJA"
     }
   ],
   "facebook": {

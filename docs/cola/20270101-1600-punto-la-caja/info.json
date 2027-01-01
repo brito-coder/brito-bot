@@ -18,5 +18,11 @@
   "palabra": "CAJA",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "17908048971674589",
+    "permalink": "https://www.instagram.com/reel/DhqguzAunmG/",
+    "fecha": "2027-01-01T19:05:41.965Z",
+    "facebook": "https://www.facebook.com/reel/4563704077214141"
+  }
 }
