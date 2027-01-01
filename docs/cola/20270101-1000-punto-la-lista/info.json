@@ -18,5 +18,11 @@
   "palabra": "LISTA",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18120259766614249",
+    "permalink": "https://www.instagram.com/reel/Dhp3bQENsIH/",
+    "fecha": "2027-01-01T13:04:27.912Z",
+    "facebook": "https://www.facebook.com/reel/1219475730823327"
+  }
 }
