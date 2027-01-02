@@ -18,5 +18,11 @@
   "palabra": "BUSCAR",
   "portada": "portada.jpg",
   "ia": true,
-  "anterior": null
+  "anterior": null,
+  "publicado": {
+    "media_id": "18672151927014099",
+    "permalink": "https://www.instagram.com/reel/DhrCktzl26K/",
+    "fecha": "2027-01-02T00:01:59.503Z",
+    "facebook": "https://www.facebook.com/reel/3010708432618559"
+  }
 }
